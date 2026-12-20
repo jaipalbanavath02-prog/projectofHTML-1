@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, rgb(255, 183, 183), rgb(255, 0, 76));
+}
+
+.wrapper {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    height: 300px;
+    width: 500px;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: start;
+}
+
+.card {
+    width: 130px;
+    background-size: cover;
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 25px;
+    margin: 0 10px;
+
+    transition: .6s cubic-bezier(.28,-0.03,0,.99);
+    box-shadow: 0px 10px 30px -5px rgba(82, 9, 9, 0.8);
+}
+
+.row{
+    color: white;
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.card .row .icon {
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px;
+}
+
+.card .row .description {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    overflow: hidden;
+    height: 80px;
+    font-size: 13px;
+    opacity: 0;   
+}
+
+
+.description p {
+    color: #f9ffc0;
+    padding-top: 5px;
+}
+
+.description h4 {
+    text-transform: uppercase;
+}
+
+input{
+    display: none;
+}
+
+input:checked + label {
+    width: 600px;
+}
+
+input:checked + label .description {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+#one {
+    background-image: url('https://images.hdqwalls.com/download/sunrise-landscape-minimalism-5k-ex-1920x1080.jpg');
+}
+
+#two{
+    background-image: url('https://www.hdwallpapers.in/download/artistic_landscape_mountains_trees_sunset_purple_sky_background_minimalist_hd_minimalism-1280x720.jpg');
+}
+
+#three{
+    background-image: url('https://rare-gallery.com/mocahbig/391766-mountain-minimalist-scenery-digital-art-4k-pc.jpg');
+}
+#four {
+    background-image: url('https://images.hdqwalls.com/download/firewatch-forest-mountains-minimalism-4k-hb-2880x1800.jpg');
+}
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <title>Verticle Accordion</title>
+</head>
+    <body>
+        <!-- Write HTML code here -->
+        <div class="wrapper">
+        <div class="container">
+            <input type="radio" name="slide" id="c1" checked>
+            <label for="c1" class="card" id="one">
+                <div class="row">
+                    <div class="icon">1</div>
+                    <div class="description">
+                        <h4>Morning</h4>
+                        <p>When sun rises</p>
+                    </div>
+                </div>
+            </label>
+            
+            <input type="radio" name="slide" id="c2" >
+            <label for="c2" class="card" id="two">
+                <div class="row">
+                    <div class="icon">2</div>
+                    <div class="description">
+                        <h4>Night</h4>
+                        <p>The silence of night.</p>
+                    </div>
+                </div>
+            </label>
+            <input type="radio" name="slide" id="c3" >
+            <label for="c3" class="card" id="three">
+                <div class="row">
+                    <div class="icon">3</div>
+                    <div class="description">
+                        <h4>Evening</h4>
+                        <p>Perfect blend of night and day!</p>
+                    </div>
+                </div>
+            </label>
+            <input type="radio" name="slide" id="c4">
+            <label for="c4" class="card" id="four">
+                <div class="row">
+                    <div class="icon">4</div>
+                    <div class="description">
+                        <h4>Mountains</h4>
+                        <p>The view of shadows</p>
+                    </div>
+                </div>
+            </label>
+        </div>
+    </div>
+        <script src="script.js"></script>
+    </body>
+</html>
